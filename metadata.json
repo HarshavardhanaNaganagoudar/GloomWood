@@ -1,0 +1,5 @@
+{
+  "name": "Gloomwood",
+  "description": "A minimalistic 2D pixel-art game with AI-powered NPC interactions.",
+  "requestFramePermissions": []
+}
